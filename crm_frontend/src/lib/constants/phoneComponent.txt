@@ -1,0 +1,14 @@
+            {/* Telefon */}
+            <PhoneInput
+              control={control}
+              name="phone"
+              label="Telefon raqam"
+              required
+              error={errors.phone}
+            />
+
+      const cleanPhone = cleanPhoneNumber(data.phone);
+      formData.append("phone", cleanPhone);
+
+
+      import PhoneInput, { cleanPhoneNumber } from "../customUI/PhoneInput";

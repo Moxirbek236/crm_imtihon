@@ -1,0 +1,28 @@
+  const [errorMessage, setErrorMessage] = useState<string | null>(null);
+
+  setErrorMessage(null); // eski xabarni tozalaymiz
+
+
+
+      console.error(" xato:", error);
+
+      const message =
+        error?.data?.message ||
+        error?.message ||
+        " xatolik yuz berdi";
+
+      // Toast va form ichida chiqaramiz
+      toast.error(message);
+      setErrorMessage(message);
+
+
+
+
+	 {errorMessage && (
+              <div className="">
+                <div className="bg-red-50 border border-red-400 text-red-600 text-sm rounded-lg p-3 flex items-start 		gap-2 mt-2">
+                  <AlertCircle size={16} className="mt-[2px]" />
+                  <span>{errorMessage}</span>
+                </div>
+              </div>
+            )}

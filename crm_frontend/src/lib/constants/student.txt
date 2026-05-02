@@ -1,0 +1,29 @@
+      if (data.location) formData.append("location", data.location);
+      if (data.Passport) formData.append("passport", data.Passport);
+      if (data.Telegram) formData.append("Telegram", data.Telegram);
+      if (data.instagram) formData.append("instagram", data.instagram);
+
+      if (vasiyList.length > 0) {
+        formData.append("Vasiy", JSON.stringify(vasiyList));
+      }
+
+      
+{
+  "fullname": "John Doe",
+  "email": "john@example.com",
+  "password": "123456",
+  "phone": "+998901234567",
+  "photo": "file.jpg",
+  "gender": "MALE",
+  "birthday": "2000-01-01",
+  "status": "ACTIVE",
+  "group": [1, 2],
+  "branchId": 1,
+  "otherDetails": {
+    "location": "Tashkent",
+    "passport": "AA1234567",
+    "Telegram": "@john_doe",
+    "instagram": "@john_ig",
+    "Vasiy": [...]
+  }
+}
